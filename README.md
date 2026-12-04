@@ -13,6 +13,20 @@ hacer.
 De los 219 sitios de medición del área de estudio, **176 están en semáforo rojo** y el
 oxígeno disuelto mediano es de 1.38 mg/L. Un río sano trae entre 7 y 9.
 
+## Capturas
+
+**Demo:** el simulador de la estación ante una descarga industrial
+![Demo del simulador de la estación](docs/img/demo-simulador.gif)
+
+**Panel de alertas**
+![Panel de alertas de calidad del agua](docs/img/panel-alertas.png)
+
+**Mapa de la cuenca y zonas vigiladas**
+![Mapa de la cuenca del Alto Atoyac](docs/img/mapa-cuenca.png)
+
+**Simulador 3D de la estación de monitoreo**
+![Simulador 3D de la estación de monitoreo](docs/img/simulador-estacion.png)
+
 ## La idea
 
 En un río que ya está permanentemente fuera de norma, una alarma por umbral fijo está
